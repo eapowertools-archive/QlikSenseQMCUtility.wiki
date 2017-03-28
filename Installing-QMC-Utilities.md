@@ -75,7 +75,7 @@ To install QMC Utilities follow the instructions below.
 	![15](https://s3.amazonaws.com/eapowertools/qmcutilities/InstallScreens/15.png)
 
 ###Time to Launch!
-To launch QMC Utilities, open a browser and enter **https://localhost:9945** if on the local server, or **https://server.example.com:9945** (where server.example.com is a fully qualified domain hostname).  Click on Hello World to review the version of QMC Utilities.  Click the other utilities for supreme awesome!
+To launch QMC Utilities, open a browser and enter **https://localhost:9945/qmcu/** if on the local server, or **https://server.example.com:9945/qmcu/** (where server.example.com is a fully qualified domain hostname).  Click on Hello World to review the version of QMC Utilities.  Click the other utilities for supreme awesome!
 
 
 ![16](https://s3.amazonaws.com/eapowertools/qmcutilities/InstallScreens/16.png)
