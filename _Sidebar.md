@@ -1,4 +1,4 @@
-[**Home**](https://github.com/eapowertools/qrs-interact/wiki)  
+[**Home**](https://github.com/eapowertools/QlikSenseQMCUtility/wiki)  
 
 [**Installation**](https://github.com/eapowertools/QlikSenseQMCUtility/wiki/QMC-Utilities-Installation-Instructions)  
 
